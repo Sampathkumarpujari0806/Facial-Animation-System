@@ -142,10 +142,10 @@ Make sure your webcam is connected and the MediaPipe model file is available in 
 
 ## Author
 
-Pujari Sampath Kumar
-🎓 B.Tech
-📧 Email: sampathkumarpujari4@gmail.com
-🔗 LinkedIn:http://www.linkedin.com/in/sampathkumarpujari
+Pujari Sampath Kumar  <br>
+🎓 B.Tech <br>
+📧 Email: sampathkumarpujari4@gmail.com  <br>
+🔗 LinkedIn:http://www.linkedin.com/in/sampathkumarpujari  <br>
 💻 GitHub: https://github.com/Sampathkumarpujari0806
 
 **Project Category:** Machine Learning | Computer Vision | Real-Time Animation
