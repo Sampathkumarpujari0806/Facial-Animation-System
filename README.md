@@ -8,11 +8,12 @@ The system captures facial movements through a webcam, detects facial expression
 
 
 
+
 ## Live Project Demo
 
 Watch the complete project demonstration:
 
-[![Real-Time Facial Motion Tracking and 2D Avatar Animation](https://img.youtube.com/vi/howCuApjBlw/maxresdefault.jpg)](https://youtu.be/howCuApjBlw)
+[![Real-Time Facial Motion Tracking and 2D Avatar Animation](https://img.youtube.com/vi/ePVzR__foiU/maxresdefault.jpg)](https://youtu.be/ePVzR__foiU)
 
 **Demo Highlights:**
 - Real-time face tracking using MediaPipe
@@ -20,6 +21,8 @@ Watch the complete project demonstration:
 - Mouth and eyebrow movement detection
 - Head pose estimation
 - Real-time 2D avatar animation
+
+[Click here to watch the full demo on YouTube](https://youtu.be/ePVzR__foiU)
 
 
 
